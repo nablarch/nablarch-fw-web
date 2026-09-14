@@ -256,7 +256,7 @@ public class SessionStoreTest {
         entry = new SessionEntry("hoge", "fuga", store);
         assertEquals(new String("fuga".getBytes()), new String((byte[])entry.get("bytes")));
 
-        entry = new SessionEntry("hoge", new Integer(13), store);
+        entry = new SessionEntry("hoge", Integer.valueOf(13), store);
         assertTrue(entry.isEmpty());
 
         entry = new SessionEntry("hoge", null, store);
